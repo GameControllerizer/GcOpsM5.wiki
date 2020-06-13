@@ -1,1 +1,1 @@
-Welcome to the GcOpsM5 wiki!
+GcOpsM5 resources
